@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+credentials.json
+account-*.json
+token*.json
+*.sqlite*
+*.db
+*.mbox
+*.xlsx
+*.log
+ApplyLedgerData/
