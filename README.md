@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/logo.svg" alt="ApplyLedger logo" width="100"></p>
+
+**[Live project website](https://abdelbarakh.github.io/ApplyLedger/)** · [How it works — 11 languages](docs/HOW_IT_WORKS.md) · [Technical architecture](docs/ARCHITECTURE.md)
+
 # ApplyLedger
 
 Turn German and English application emails into a local Excel tracker. Run a demo, import an MBOX archive, or connect Gmail accounts one at a time. No Telegram, AI provider or GPU required.
@@ -51,4 +55,5 @@ Run python -m unittest -v after installing requirements. Tests use synthetic dat
 **Work in progress — archival snapshot, not the latest local version.** This is the recovered 14 December 2026 archive. No Git history was present in that archive. The seven original unit tests passed on Linux with Python and XlsxWriter 3.3.5; the synthetic CLI demo generated a workbook. Gmail OAuth and Windows launchers were not exercised. Newer ingestion and ML work remains on the original computer and is not included. No personal data is bundled.
 
 - [Status](STATUS.md) · [Roadmap](ROADMAP.md) · [Architecture](docs/ARCHITECTURE.md) · [Case study](docs/CASE_STUDY.md) · [Security](docs/SECURITY.md)
-- [Project site source](docs/index.html) (deployment pending)
+- [Project website](https://abdelbarakh.github.io/ApplyLedger/)
+
