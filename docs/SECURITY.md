@@ -1,0 +1,2 @@
+# Security and privacy
+Gmail read-only scope; no send or label mutation. OAuth tokens, mail archives, databases and Excel reports must never enter version control. The local ledger contains sender names, subjects and account identifiers and is not encrypted. Restrict its filesystem access and retain only necessary data. Verify inferred interview and application statuses manually. Synthetic tests only. Do not execute against an organizational account without authorization. Report security issues privately through GitHub if available.
