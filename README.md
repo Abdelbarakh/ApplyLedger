@@ -6,6 +6,10 @@
 
 Turn German and English application emails into a local Excel tracker. Run a demo, import an MBOX archive, or connect Gmail accounts one at a time. No Telegram, AI provider or GPU required.
 
+<!-- technical-navigation:start -->
+**Engineering & technical documentation:** [Architecture & data flow](docs/ARCHITECTURE.md) · [Engineering case study](docs/CASE_STUDY.md) · [Security](docs/SECURITY.md) · [CI & build status](https://github.com/Abdelbarakh/ApplyLedger/actions) · [Tests & verification](#development)
+<!-- technical-navigation:end -->
+
 <!-- platform-access:start -->
 ## Downloads & quick install
 
