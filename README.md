@@ -6,6 +6,20 @@
 
 Turn German and English application emails into a local Excel tracker. Run a demo, import an MBOX archive, or connect Gmail accounts one at a time. No Telegram, AI provider or GPU required.
 
+<!-- platform-access:start -->
+## Downloads & quick install
+
+[![Windows: Source](docs/platform-badges/windows.svg)](#windows-quick-start) [![Linux: Source](https://img.shields.io/badge/Linux-Source-555555?style=for-the-badge&logo=linux&logoColor=white)](#windows-quick-start) [![macOS: Source](https://img.shields.io/badge/macOS-Source-555555?style=for-the-badge&logo=apple&logoColor=white)](#windows-quick-start) [![CLI: Guide](https://img.shields.io/badge/CLI-Guide-555555?style=for-the-badge&logo=gnubash&logoColor=white)](#windows-quick-start)
+
+- **Desktop:** [Run from source](#windows-quick-start) with Python; Windows, Linux and macOS are source-based targets, not published native installers. Compatibility and test coverage vary by OS.
+- **Mobile:** no standalone Android/iOS application is linked.
+- **Terminal:** use the project’s documented [CLI commands](#windows-quick-start).
+
+![Google Play: Not listed](https://img.shields.io/badge/Google%20Play-Not%20listed-666666?style=for-the-badge&logo=googleplay&logoColor=white) ![App Store: Not listed](https://img.shields.io/badge/App%20Store-Not%20listed-666666?style=for-the-badge&logo=appstore&logoColor=white)
+
+No verified store listing is linked. Store badges indicate availability status, not download buttons.
+<!-- platform-access:end -->
+
 ## Windows quick start
 
 Install Python 3.11+ with the Python launcher. Extract the ZIP and open PowerShell in the folder containing tracker.py.
